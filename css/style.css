@@ -1,0 +1,482 @@
+::selection{
+    background-color: #CBFE1C;
+    color:#0B0E13;
+}
+body {
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Days One', sans-serif;
+}
+
+:root {
+    .fs-20 {
+        font-size: 20px;
+    }
+
+    .main-color {
+        color: #CBFE1C;
+    }
+
+    .text-ramadi {
+        --bs-navbar-active-color: #e2e2e3;
+        --bs-nav-link-color: #e2e2e3;
+    }
+
+    .text-ramadi1 {
+        color: #D1D5DC;
+    }
+
+    .text-ramadi2 {
+        color: #8F97A4;
+    }
+
+    .text-ramadi3 {
+        color: #9b9b9b;
+    }
+
+    .text-ramadi4 {
+        color: #5d5d5d;
+    }
+
+    .text-ramadi5 {
+        color: #c4c4c4;
+    }
+    .text-ramadi6{
+        color: #99A1AF;
+    }
+    .text-white2{
+        color: #F1F1F1;
+    }
+
+    .main-bg {
+        background-color: #0B0E13;
+    }
+
+    .bg-lamony {
+        background-color: #cbfe1c;
+    }
+
+    .bg-azrk {
+        background-color: #101725;
+    }
+
+    .px-32 {
+        padding-inline: 32px;
+    }
+
+    .p-80 {
+        padding-block: 80px;
+    }
+
+    .p-90 {
+        padding-block: 95px;
+    }
+
+    .fs-18 {
+        font-size: 18px;
+    }
+
+    .fs-20 {
+        font-size: 20px;
+    }
+
+    .fs-12 {
+        font-size: 12px;
+    }
+
+    .fs-14 {
+        font-size: 14px;
+    }
+}
+
+/*navbar*/
+.navbar {
+    border-bottom: 2px solid #1E2939;
+}
+.nav-item .lmoni{
+    transition: color 300ms;
+}
+.nav-item .lmoni:hover{
+color: #B7E61B;
+}
+.navbar-nav .nav-link.active {
+  color: #B7E61B;
+}
+.sea {
+    transition: background-color 300ms;
+}
+
+.sea:hover {
+    background-color: #A4CE1A;
+}
+
+.akn {
+    color: #fff;
+    transition: color 300ms;
+}
+
+.akn:hover {
+    color: #B7E61B;
+}
+
+/*section1*/
+.hero {
+    min-height: calc(100vh - 70px);
+    padding-top: 200px;
+    padding-bottom: 135px;
+     background-image: linear-gradient(rgba(0, 0, 0, 0.87), rgba(0, 0, 0, 0.90)),
+        url("../images/hero-bg.jpg");
+        background-size: cover;
+    background-position: center;
+}
+
+.now {
+    transition: background-color 300ms;
+}
+
+.now:hover {
+    background-color: #A4CD18;
+}
+
+.tour {
+    border: 2px solid #8db014;
+    transition: background-color 300ms, border-color 300ms, color 300ms;
+}
+
+.tour:hover {
+    background-color: #CBFE1C;
+    border-color: #CBFE1C;
+    color: #0B0E13;
+}
+
+.hero-img img {
+    border: 4px solid #84EE5A;
+}
+
+.player {
+    left: -30px;
+    bottom: -35px;
+    padding: 20px;
+    background-color: #0B0E13;
+    border: 2px solid #364153;
+    border-radius: 12px;
+}
+
+/*section2*/
+.game-img {
+    height: 320px;
+    border-radius: 20px;
+}
+
+.decor2 {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(to left, transparent, #cbfe1c);
+}
+
+.decor1 {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #cbfe1c);
+}
+
+.arrow-icon {
+    width: 58px;
+    height: 58px;
+    border: 2px solid #2D3646;
+    color: #8b93a0;
+    font-size: 20px;
+    transition: border-color 300ms, color 300ms;
+}
+
+.arrow-icon:hover {
+    border-color: #cbfe1c;
+    color: #cbfe1c;
+}
+
+.view {
+    border: 2px solid #8db014;
+    transition: background-color 300ms, border-color 300ms, color 300ms;
+}
+
+.view:hover {
+    background-color: #CBFE1C;
+    border-color: #CBFE1C;
+    color: #0B0E13;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.up-card {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    padding: 20px;
+    border: 2px solid #cbfe1c;
+    border-radius: 20px;
+    background: linear-gradient(to top,
+            rgba(203, 254, 28, 0.92) 0%,
+            rgba(203, 254, 28, 0.55) 30%,
+            rgba(203, 254, 28, 0.12) 45%,
+            rgba(203, 254, 28, 0.04) 60%);
+    transition: opacity 300ms;
+}
+
+.game-card:hover .up-card {
+    opacity: 1;
+}
+
+.adven {
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    background: rgba(11, 14, 19, 0.85);
+    color: #fff;
+    font-weight: 700;
+}
+
+/*section3*/
+.card-play,
+.img-play {
+    height: 326px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-play {
+    padding-bottom: 30px;
+    background-color: #1a1a1a;
+    border: 2px solid #1E2939;
+    transition: border-color 300ms;
+}
+
+.title-play {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #fff;
+}
+
+.icon-play {
+    width: 72px;
+    height: 72px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 24px;
+    color: #CBFE1C;
+    background-color: #1e2939;
+    transition: background-color 300ms, color 300ms;
+}
+
+.card-play::before,
+.card-play::after {
+    content: "";
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    background-color: #CBFE1C;
+    opacity: 0;
+    transition: opacity 300ms;
+}
+
+.card-play::before {
+    top: 18px;
+    left: 18px;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.card-play::after {
+    bottom: 18px;
+    right: 18px;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.card-play:hover {
+    border-color: #C5F726;
+}
+
+.card-play:hover .wwd-icon {
+    background-color: #CBFE1C;
+    color: #0B0E13;
+}
+
+.card-play:hover::before,
+.card-play:hover::after {
+    opacity: 1;
+}
+
+.line-play {
+    width: min(750px, 80%);
+    height: 2px;
+    margin: 50px auto 0;
+    background: linear-gradient(90deg, transparent, #b7e61b 50%, transparent);
+    box-shadow: 0 0 20px rgba(183, 230, 27, 0.6);
+}
+
+.logo-play {
+    gap: 20px;
+    padding: 90px 0 100px;
+    background: radial-gradient(ellipse 45% 50% at 50% 50%, rgba(183, 230, 27, 0.55), transparent 100%);
+}
+
+.run-logo {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+
+.logos {
+    min-width: 100%;
+    gap: 20px;
+    padding-right: 20px;
+    animation: marquee-left 30s linear infinite;
+}
+
+.run-logo.reverse .logos {
+    animation-name: marquee-right;
+}
+
+.logos img {
+    width: 120px;
+    height: 120px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+@keyframes marquee-left {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes marquee-right {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+/*section4*/
+.person {
+    height: 360px;
+}
+
+.person img {
+    filter: grayscale(1);
+    transition: filter 400ms;
+}
+
+.person::after {
+    content: "";
+    position: absolute;
+    inset: 40% 0 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
+.tom {
+    writing-mode: vertical-rl;
+    letter-spacing: 2px;
+    transition: color 300ms;
+}
+
+.person:hover img {
+    filter: grayscale(0);
+}
+
+.person:hover .pro,
+.person:hover .tom {
+    color: #b7e61b;
+}
+
+/*section5*/
+.phone {
+    min-height: 160px;
+    background-color: #1E2939;
+    padding: 40px;
+    margin-bottom: 32px;
+}
+
+.loca {
+    width: 65px;
+    height: 65px;
+    color: #0a0e14;
+}
+.community {
+    padding: 40px;
+    color: #0a0e14;
+    background: linear-gradient(90deg, #c4f01c 0%, #7ceb5e 55%, #10e078 100%);
+}
+.social {
+    width: 50px;
+    height: 50px;
+    background-color: #0a0e14;
+    transition: background-color 300ms;
+}
+.social:hover {
+    background-color:#273B20
+}
+.forma{
+  background: #1E2939;
+  border-radius: 16px;
+  padding: 32px;
+  border-radius: 22px;
+}
+.fild{
+    background-color: #364153;
+     border: 1px solid #4a5565;
+  border-radius: 8px;
+   padding: 12px 16px;
+   color: #DDDEE0;
+    resize: none;
+}
+.fild::placeholder {
+  color: #99a1af;
+}
+.fild:focus {
+      background-color: #364153;
+  border: 3px solid #cbfe1c;
+  box-shadow: none;
+}
+.check-box {
+  width: 20px;
+  height: 20px;
+}
+.sub {
+  border-top: 1px solid #364153;
+}
+/*footer*/
+.footer {
+  background-color: #000000;
+  padding: 60px  40px;
+}
+.valo{
+     transition: color 300ms;
+     line-height: 2.3;
+}
+.valo:hover{
+     color: #cbfe1c;
+}
+.cook{
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid #1e2939;
+}
